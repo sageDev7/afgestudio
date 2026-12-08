@@ -472,3 +472,36 @@ body.nav-open .burger span,.burger:active span{background:#fff}
   .trazo{inset:auto;left:-70%;width:240%;height:auto;aspect-ratio:1440/900;bottom:-4%}
   .trazo-nos{top:0;bottom:auto;left:-70%}
 }
+
+/* ---------- privacidad y 404 (generar_extras.py) ---------- */
+.legal-hero{padding:calc(var(--hdr) + 5rem) 0 3.6rem;background:var(--dark-2);color:#fff}
+.legal-hero .h2{color:#fff}
+.legal{padding:80px 0 120px;background:var(--abyss)}
+.legal-in>*{max-width:46rem}
+.legal-date{margin-bottom:2.2rem;font-size:.85rem;font-weight:600;color:var(--accent-l)}
+.legal h2{margin:2.4rem 0 .8rem;font-family:var(--head);font-size:1.45rem}
+.legal p,.legal li{color:var(--muted-d)}
+.legal p+p{margin-top:.8rem}
+.legal ul{display:grid;gap:.5rem;margin:.8rem 0}
+.legal li{position:relative;padding-left:1.3rem}
+.legal li::before{content:"";position:absolute;left:0;top:.8em;width:.55rem;height:1px;background:var(--accent-l)}
+.nf{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:calc(var(--hdr) + 3rem) 0 4rem;background:var(--abyss)}
+.nf-num{display:block;margin-bottom:1rem;font-family:var(--head);font-size:clamp(6rem,14vw,11rem);line-height:.85;color:var(--accent-l)}
+.nf .lead{margin:1.2rem 0 2rem;max-width:34rem}
+.nf-ctas{display:flex;flex-wrap:wrap;gap:1rem}
+@media (max-width:768px){
+  .legal-hero{padding:calc(var(--hdr) + 3rem) 0 2.6rem;text-align:center}
+  .legal{padding:56px 0 84px}
+  .nf{text-align:center}
+  .nf .lead{margin-left:auto;margin-right:auto}
+  .nf-ctas{flex-direction:column;align-items:center}
+  .nf-ctas .btn{width:100%;max-width:300px}
+}
+
+/* páginas internas (privacidad, 404): logo siempre visible y títulos claros sobre oscuro */
+.pg-int .hdr .hdr-logo{opacity:1;pointer-events:auto}
+.legal h2,.nf .h2{color:#fff}
+.legal b,.legal strong{color:#fff}
+.legal a{color:var(--accent-l)}
+.nf .h2 em{color:var(--accent-l)}
+.nf .lead{color:var(--muted-d)}

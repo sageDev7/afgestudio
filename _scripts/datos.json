@@ -1,0 +1,13 @@
+{
+  "sitio": "AFG Estudio Jurídico",
+  "titulo_corto": "AFG Estudio Jurídico",
+  "responsable": "AFG Estudio Jurídico",
+  "domicilio": "Av. Rivadavia 22, 2º piso, Resistencia, Chaco",
+  "email": "",
+  "telefono": "+54 9 362 453-7811",
+  "persona": "nosotros",
+  "formulario": false,
+  "btn": "btn-gold",
+  "theme_color": "#0A1929",
+  "css": {"fondo": "var(--abyss)", "fondo_hero": "var(--dark-2)", "texto_hero": "#fff", "acento": "var(--accent-l)", "muted": "var(--muted-d)", "titulos": "var(--head)"}
+}
