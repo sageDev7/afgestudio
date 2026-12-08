@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showcase Axel - AFG Abogados v2</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1e3a5f;
+            --secondary: #c0ad71;
+            --dark: #0a1929;
+            --white: #ffffff;
+            --placeholder-bg: #222222; /* Fondo sólido para varita mágica */
+            --laptop-frame: #111111;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #111; font-family: 'Montserrat', sans-serif; display: flex; flex-direction: column; align-items: center; padding: 50px; }
+        
+        .ad-container {
+            width: 1080px; height: 1350px;
+            position: relative; overflow: hidden;
+            background: var(--dark); margin-bottom: 40px;
+            box-shadow: 0 0 80px rgba(0,0,0,0.8);
+        }
+
+        .bg-image {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            background-size: cover; background-position: center;
+            filter: grayscale(100%) brightness(0.15); z-index: 0;
+        }
+
+        .color-overlay {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            background: var(--primary); mix-blend-mode: multiply;
+            opacity: 0.94; z-index: 1;
+        }
+
+        .content {
+            position: relative; z-index: 2;
+            width: 100%; height: 100%;
+            display: flex; flex-direction: column;
+            justify-content: center; /* Centrado vertical total */
+            padding: 90px; color: var(--white);
+        }
+
+        h2 { font-family: 'Playfair Display', serif; font-size: 75px; line-height: 1.1; margin-bottom: 30px; text-align: center; }
+        .accent { color: var(--secondary); font-weight: 800; }
+        .tag { text-transform: uppercase; letter-spacing: 6px; color: var(--secondary); font-size: 18px; margin-bottom: 25px; font-weight: 700; text-align: center; border-bottom: 2px solid var(--secondary); padding-bottom: 10px; width: fit-content; margin-left: auto; margin-right: auto; }
+
+        /* MOCKUP CON MARCOS DEFINIDOS */
+        .mockup-laptop { width: 920px; margin: 20px auto; position: relative; }
+        .screen-laptop-frame { 
+            background: var(--laptop-frame); /* El marco físico de la laptop */
+            border-radius: 25px 25px 0 0; 
+            padding: 20px; /* Grosor del marco/bezel */
+            box-shadow: 0 40px 100px rgba(0,0,0,0.7);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .screen-content-area {
+            background: var(--placeholder-bg); /* Área para la captura */
+            height: 440px;
+            display: flex; align-items: center; justify-content: center;
+            color: var(--secondary); font-weight: 800; font-size: 20px; text-align: center;
+            border-radius: 8px; /* Esquinas internas redondeadas */
+        }
+        .laptop-base { background: linear-gradient(to bottom, #333 0%, #111 100%); height: 22px; border-radius: 0 0 20px 20px; width: 104%; margin-left: -2%; }
+
+        .mockup-phone { 
+            width: 380px; height: 750px; background: var(--placeholder-bg); border: 15px solid #1a1a1a; border-radius: 65px;
+            overflow: hidden; margin: 0 auto; display: flex; align-items: center; justify-content: center;
+            color: var(--secondary); font-weight: 800; font-size: 18px; text-align: center; box-shadow: 0 40px 80px rgba(0,0,0,0.6);
+        }
+
+        .placeholder-box {
+            background: var(--placeholder-bg); border-radius: 30px; width: 100%; height: 450px;
+            display: flex; align-items: center; justify-content: center; color: var(--secondary);
+            font-weight: 800; font-size: 22px; margin-top: 30px; border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .info-card { background: rgba(255,255,255,0.05); padding: 40px; border-radius: 20px; margin-top: 30px; text-align: center; border: 1px solid rgba(192, 173, 113, 0.1); }
+        .info-card p { font-size: 26px; font-weight: 300; line-height: 1.5; }
+
+        .niche-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 30px; }
+        .niche-item { background: rgba(255,255,255,0.05); padding: 25px; border-radius: 15px; display: flex; align-items: center; gap: 15px; font-size: 22px; border-left: 4px solid var(--secondary); }
+        .niche-item i { color: var(--secondary); }
+
+        /* CTA CON COLORES SOLICITADOS */
+        .cta-box {
+            background: var(--secondary); color: var(--primary); /* Fondo dorado, texto azul */
+            padding: 45px 90px; font-size: 35px; font-weight: 900; letter-spacing: 2px;
+            display: inline-block; margin-top: 50px; text-transform: uppercase;
+        }
+
+        .dl-btn { width: 1080px; padding: 25px; background: var(--secondary); color: var(--primary); border: none; font-weight: 800; font-size: 20px; cursor: pointer; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 60px; }
+    </style>
+</head>
+<body>
+
+    <div class="ad-container" id="s1">
+        <div class="bg-image" style="background-image: url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1080');"></div>
+        <div class="color-overlay"></div>
+        <div class="content">
+            <span class="tag">Caso de Éxito</span>
+            <h2>Landing Page <br>para <span class="accent">AFG Abogados.</span></h2>
+            <div class="mockup-laptop">
+                <div class="screen-laptop-frame">
+                    <div class="screen-content-area">VARITA MÁGICA AQUÍ<br>(HOME DESKTOP)</div>
+                </div>
+                <div class="laptop-base"></div>
+            </div>
+            <p style="text-align: center; font-size: 22px; margin-top: 30px; opacity: 0.8;">Un proyecto integral para una firma legal de prestigio en Chaco.</p>
+        </div>
+    </div>
+    <button class="dl-btn" onclick="download('s1', '01-portada')">Descargar Portada</button>
+
+    <div class="ad-container" id="s2">
+        <div class="bg-image" style="background-image: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=1080');"></div>
+        <div class="color-overlay"></div>
+        <div class="content">
+            <span class="tag">Identidad Visual</span>
+            <h2>Interfaz que <br><span class="accent">proyecta seguridad.</span></h2>
+            <div class="placeholder-box">VARITA MÁGICA AQUÍ<br>(NOSOTROS / VALORES)</div>
+            <div class="info-card">
+                <p>Paleta Navy & Gold curada para transmitir la seriedad y excelencia que define al estudio en cada consulta.</p>
+            </div>
+        </div>
+    </div>
+    <button class="dl-btn" onclick="download('s2', '02-ui-ux')">Descargar Slide 2</button>
+
+    <div class="ad-container" id="s3">
+        <div class="bg-image" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1080');"></div>
+        <div class="color-overlay"></div>
+        <div class="content">
+            <span class="tag">Funcionalidades</span>
+            <h2>Más que una web, <br><span class="accent">una herramienta.</span></h2>
+            <div class="niche-grid">
+                <div class="niche-item"><i class="fab fa-whatsapp"></i> WhatsApp Hub</div>
+                <div class="niche-item"><i class="fas fa-file-contract"></i> Smart Forms</div>
+            </div>
+            <div class="placeholder-box" style="height: 400px;">VARITA MÁGICA AQUÍ<br>(SECCIÓN CONTACTO)</div>
+        </div>
+    </div>
+    <button class="dl-btn" onclick="download('s3', '03-funciones')">Descargar Slide 3</button>
+
+    <div class="ad-container" id="s4">
+        <div class="bg-image" style="background-image: url('https://images.unsplash.com/photo-1512428559087-560fa5ceab42?q=80&w=1080');"></div>
+        <div class="color-overlay"></div>
+        <div class="content">
+            <span class="tag">Optimización</span>
+            <h2>Navegación fluida <br><span class="accent">en smartphones.</span></h2>
+            <div class="mockup-phone">VARITA MÁGICA AQUÍ<br>(HOME MOBILE)</div>
+            <p style="text-align: center; margin-top: 30px; font-size: 22px; font-weight: 300;">Arquitectura responsiva: el primer contacto legal ocurre en la palma de la mano.</p>
+        </div>
+    </div>
+    <button class="dl-btn" onclick="download('s4', '04-mobile')">Descargar Slide 4</button>
+
+    <div class="ad-container" id="s5">
+        <div class="bg-image" style="background-image: url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1080');"></div>
+        <div class="color-overlay"></div>
+        <div class="content">
+            <span class="tag">Arquitectura</span>
+            <h2>Estructura basada <br><span class="accent">en objetivos.</span></h2>
+            <div class="placeholder-box">VARITA MÁGICA AQUÍ<br>(ÁREAS DE PRÁCTICA)</div>
+            <div class="info-card">
+                <p>Estructuré el sitio para que el cliente legal encuentre su solución en menos de 3 clics.</p>
+            </div>
+        </div>
+    </div>
+    <button class="dl-btn" onclick="download('s5', '05-arquitectura')">Descargar Slide 5</button>
+
+    <div class="ad-container" id="s6">
+        <div class="bg-image" style="background-image: url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=1080');"></div>
+        <div class="color-overlay"></div>
+        <div class="content">
+            <span class="tag">Especialización</span>
+            <h2>Impulso tu empresa <br><span class="accent">al siguiente nivel.</span></h2>
+            <div class="niche-grid">
+                <div class="niche-item"><i class="fas fa-balance-scale"></i> Estudios Jurídicos</div>
+                <div class="niche-item"><i class="fas fa-heartbeat"></i> Médicos</div>
+                <div class="niche-item"><i class="fas fa-microscope"></i> Laboratorios</div>
+                <div class="niche-item"><i class="fas fa-dumbbell"></i> Gimnasios</div>
+                <div class="niche-item"><i class="fas fa-utensils"></i> Restaurantes</div>
+                <div class="niche-item"><i class="fas fa-store"></i> Comercios</div>
+            </div>
+            <div class="placeholder-box" style="height: 380px;">VARITA MÁGICA AQUÍ<br>(COLLAGE PORTFOLIO)</div>
+        </div>
+    </div>
+    <button class="dl-btn" onclick="download('s6', '06-nichos')">Descargar Slide 6</button>
+
+    <div class="ad-container" id="s7">
+        <div class="bg-image" style="background-image: url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1080');"></div>
+        <div class="color-overlay"></div>
+        <div class="content" style="text-align: center; align-items: center;">
+            <span class="tag">ES TU MOMENTO</span>
+            <h2 style="font-size: 90px;">¿Damos <br><span class="accent">el salto?</span></h2>
+            <p style="font-size: 32px; font-weight: 300; margin-top: 20px;">Al igual que AFG Abogados, llevá tu marca al siguiente nivel profesional.</p>
+            <div class="cta-box">
+                PEDÍ TU BOCETO GRATIS
+            </div>
+        </div>
+    </div>
+    <button class="dl-btn" onclick="download('s7', '07-cta')">Descargar Slide 7</button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script>
+        function download(id, name) {
+            html2canvas(document.getElementById(id), {
+                scale: 2, useCORS: true, width: 1080, height: 1350
+            }).then(canvas => {
+                const link = document.createElement('a');
+                link.download = `axel-showcase-afg-${name}.png`;
+                link.href = canvas.toDataURL();
+                link.click();
+            });
+        }
+    </script>
+</body>
+</html>
